@@ -54,6 +54,10 @@ Beş kayak merkezi için orman sınıfı seçildi, alan kesildi ve yeni ızgarad
 
 Yükseklik verileri
 
+Generated using European Union's Copernicus Land Monitoring Service information.
+EU-DEM yükseklik verileri oyun alanlarına göre kesildi ve arazi ızgarasına yeniden örneklendi.
+https://land.copernicus.eu/en/data-policy
+
 Mapzen Terrain Tiles • AWS Open Data • Terrarium
 https://registry.opendata.aws/terrain-tiles/
 https://github.com/tilezen/joerd/blob/master/docs/attribution.md
